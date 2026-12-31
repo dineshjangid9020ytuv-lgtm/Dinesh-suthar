@@ -1,0 +1,29 @@
+:root{--saffron:#E8741A;--saffron-d:#C25A0C;--bg:#FBF1E2;--surface:#FFF8EC;--text:#3B2412;--muted:#8A6A4F;--border:#E9D3B4;--bead:#D9C3A3;--r:14px;--sh:0 2px 10px rgba(120,60,10,.12);--font:"Inter","Noto Sans Devanagari",system-ui,sans-serif;--dur:.2s}
+[data-theme=night]{--bg:#1B1410;--surface:#262019;--text:#F3E4CF;--muted:#B39A7E;--border:#3D3126;--bead:#4A3C2E;--sh:0 2px 10px rgba(0,0,0,.4)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);transition:background var(--dur)}
+.app{max-width:720px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--border)}
+.logo{font-family:"Cormorant Garamond","Noto Sans Devanagari",serif;font-size:1.4rem;color:var(--saffron-d)}
+main{flex:1;padding:16px;padding-bottom:84px}.stack{display:flex;flex-direction:column;gap:14px}
+h1{font-family:"Cormorant Garamond","Noto Sans Devanagari",serif;margin:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:14px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.lbl{color:var(--muted);font-size:.85rem}.val{font-size:1.5rem;font-weight:600}.val.big{font-size:1.8rem;color:var(--saffron-d)}
+.btn{background:var(--saffron);color:#fff;border:0;border-radius:var(--r);padding:12px 18px;font:inherit;font-weight:600;cursor:pointer;transition:transform .1s,background var(--dur)}
+.btn:hover{background:var(--saffron-d)}.btn:active{transform:scale(.96)}.btn:disabled{opacity:.5}
+.btn.ghost{background:transparent;color:var(--saffron-d);border:1px solid var(--border)}.btn.big{padding:18px;font-size:1.15rem}.btn.danger{background:#9B2C1B}
+input,select{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text)}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:720px;margin:auto;display:flex;background:var(--surface);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;padding:14px 4px;background:none;border:0;color:var(--muted);font:inherit;cursor:pointer}nav button.on{color:var(--saffron-d);font-weight:700;border-top:3px solid var(--saffron)}
+.arena{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:14px;min-height:70dvh;touch-action:manipulation;user-select:none;cursor:pointer}
+.arena.fs{position:fixed;inset:0;z-index:50;border-radius:0;overflow:auto;background:var(--bg)}
+.arena-top{display:flex;gap:8px;width:100%;justify-content:space-between}.mantra{font-family:"Cormorant Garamond","Noto Sans Devanagari",serif;font-size:2rem;margin:0;color:var(--saffron-d);text-align:center}
+.mala{width:min(78vw,340px);height:auto}.bead{fill:var(--bead);transition:fill .15s,r .15s}.bead.on{fill:#000}[data-theme=night] .bead.on{fill:#000;stroke:var(--saffron);stroke-width:1}
+.mala-num{font-size:44px;font-weight:700;fill:var(--text)}.mala-sub{font-size:14px;fill:var(--muted)}
+.count{font-size:2.2rem;font-weight:700;animation:pop .18s}@keyframes pop{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hint,small{color:var(--muted)}.bar{height:10px;border-radius:99px;background:var(--border);overflow:hidden}.bar div{height:100%;background:var(--saffron);transition:width .4s}
+.chart{display:flex;align-items:flex-end;gap:6px;height:100px}.chart div{flex:1;background:var(--saffron);border-radius:4px 4px 0 0;transition:height .4s}
+.timer{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}.time{font-size:2.4rem;font-variant-numeric:tabular-nums;font-weight:600}
+.row{display:flex;gap:8px;align-items:center}.seg{display:flex;gap:6px}.seg button{padding:8px 12px;border-radius:99px;border:1px solid var(--border);background:none;color:var(--text);cursor:pointer}.seg .on{background:var(--saffron);color:#fff}
+.toast{background:var(--saffron-d);color:#fff;padding:8px 14px;border-radius:99px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
